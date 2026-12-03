@@ -72,3 +72,4 @@ See **[DEPLOY.md](DEPLOY.md)** — VPS + DNS, SQLite, SSL, backups.
 npm run backup:cms                       # -> backups/qualcus-cms-<date>.tar.gz
 node scripts/backup-cms.mjs restore <file>.tar.gz
 ```
+# www.qualcus.com
